@@ -35,10 +35,3 @@ O objetivo é permitir ao usuário **adicionar, visualizar, marcar como concluí
 ⚠️ O projeto utiliza **Tailwind CSS**, então é necessário garantir que o **PostCSS** e o arquivo de configuração do Tailwind estejam corretamente configurados.  
 
 ---
-
-## ⚙️ Instalação e Execução  
-
-1. **Clone o repositório**  
-   ```bash
-   git clone <url-do-repositorio>
-   cd <nome-da-pasta>
